@@ -1,0 +1,9 @@
+d3Force="charge"
+d3ForceCharge={-1500}
+d3Force="link"
+d3ForceLinkDistance={300}
+d3Force="center"
+d3ForceCenterStrength={0.01}
+warmupTicks={200}
+cooldownTicks={1000}
+cooldownTime={30000}
